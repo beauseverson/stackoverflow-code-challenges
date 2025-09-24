@@ -4,7 +4,7 @@ from collections import Counter
 
 # setup argparse to accept a (required) filenname argument
 parser = argparse.ArgumentParser(description="A script that will find the most common occurance of an integer in a file.")
-parser.add_argument("file", required=True, type=str, help="A required file argument")
+parser.add_argument("file", type=str, help="A required file argument")
 args = parser.parse_args()
 
 def find_most_frequent_counter(data_list):
