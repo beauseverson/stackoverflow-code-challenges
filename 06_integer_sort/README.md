@@ -10,7 +10,7 @@ Once your code is complete, please benchmark its performance on this list of 1 m
 
 Winners are selected by the community’s votes. Voters should select the responses which have the best performance or other notable attributes.
 
-# Solution Explaination
+### Solution Explaination
 
 Using Python the built-in collections.Counter() has a method that does exaclty this. It uses the underlying `dict` type to hash its values into a dictionary for quick referencing and counting. On average to return the top result for 10,000 items it was around 0.0017-0.002 seconds. For the 1Million list, it was around 0.12 seconds.
 
